@@ -1,0 +1,27 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "devops-task-tracker",
+	"main": "src/index.js",
+	"compatibility_date": "2026-12-11",
+	"assets": {
+		"directory": "./public",
+		"binding": "ASSETS",
+		"run_worker_first": [
+			"/api/*"
+		]
+	},
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "devops-task-tracker-db",
+			"database_id": "d4246a74-b89d-4b1b-90ff-fd9925a35c1a",
+			"migrations_dir": "migrations"
+		},
+		{
+			"binding": "devops_task_tracker_db",
+			"database_name": "devops-task-tracker-db",
+			"database_id": "d4246a74-b89d-4b1b-90ff-fd9925a35c1a",
+			"remote": true
+		}
+	]
+}
