@@ -30,3 +30,117 @@ button:hover { filter: brightness(.94); }
 .status { font-size: 12px; padding: 5px 9px; border-radius: 20px; background: #eef1f7; white-space: nowrap; }
 footer { color: #8792a3; text-align: center; margin: 35px 0; font-size: 13px; }
 @media (max-width: 620px) { .hero { display: block; } .health { display: inline-block; } form { grid-template-columns: 1fr; } label:nth-child(2) { grid-row: auto; } }
+
+
+/* =================================
+   DARK THEME - DEVOPS TASK TRACKER
+================================= */
+
+:root {
+    color-scheme: dark;
+
+    --bg-color: #09090b;
+    --surface-color: #18181b;
+    --card-color: #202024;
+    --text-color: #f4f4f5;
+    --muted-color: #a1a1aa;
+    --border-color: #35353b;
+    --primary-color: #6366f1;
+    --primary-hover: #4f46e5;
+}
+
+/* Main website background */
+html,
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+/* Main content sections */
+header,
+nav,
+main,
+section,
+footer {
+    color: var(--text-color);
+}
+
+/* Cards and task containers */
+.card,
+.task,
+.task-card,
+.task-item,
+.container,
+.panel,
+.dashboard {
+    background-color: var(--surface-color);
+    color: var(--text-color);
+    border-color: var(--border-color);
+}
+
+/* Headings and paragraphs */
+h1, h2, h3, h4, h5, h6,
+p,
+label,
+span {
+    color: inherit;
+}
+
+/* Input fields */
+input,
+textarea,
+select {
+    background-color: var(--card-color);
+    color: var(--text-color);
+    border: 1px solid var(--border-color);
+}
+
+/* Placeholder text */
+input::placeholder,
+textarea::placeholder {
+    color: var(--muted-color);
+}
+
+/* Buttons */
+button {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: var(--primary-hover);
+}
+
+/* Links */
+a {
+    color: #818cf8;
+}
+
+/* Horizontal lines */
+hr {
+    border-color: var(--border-color);
+}
+
+/* Tables */
+table,
+th,
+td {
+    border-color: var(--border-color);
+    color: var(--text-color);
+}
+
+/* Smooth theme transition */
+body,
+div,
+section,
+article,
+button,
+input,
+textarea,
+select {
+    transition: background-color 0.2s ease,
+                color 0.2s ease,
+                border-color 0.2s ease;
+}
